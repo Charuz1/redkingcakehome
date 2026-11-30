@@ -210,13 +210,13 @@
         <div class="hidden lg:flex items-center gap-3">
           <button type="button" onclick="openAdminModal()" id="header-status-badge"
             class="flex items-center gap-2 px-3 py-1.5 rounded-full bg-emerald-50 border border-emerald-200/60 text-emerald-800 text-xs font-semibold hover:bg-emerald-100 transition-all cursor-pointer shadow-xs select-none"
-            title="Store Status: Open 24/7 (Click for Admin Controls)">
+            title="Store Status: Open 8.00 AM - 10.00 PM (Click for Admin Controls)">
             <span class="relative flex h-2.5 w-2.5" id="header-status-dot">
               <span
                 class="animate-ping absolute inline-flex h-full w-full rounded-full bg-emerald-400 opacity-75"></span>
               <span class="relative inline-flex rounded-full h-2.5 w-2.5 bg-emerald-500"></span>
             </span>
-            <span id="header-status-text">Open 24/7</span>
+            <span id="header-status-text">Open 8.00 AM - 10.00 PM</span>
           </button>
 
           <!-- Facebook Direct Page -->
@@ -273,7 +273,7 @@
           class="flex items-center gap-2 text-emerald-800 text-xs font-semibold text-left select-none cursor-pointer"
           title="Store Status (Click for Admin Controls)">
           <span class="inline-block w-2.5 h-2.5 rounded-full bg-emerald-500" id="mobile-status-dot"></span>
-          <span id="mobile-status-text">Bakery Open 24 Hours, Monday – Sunday</span>
+          <span id="mobile-status-text">Bakery Open 8.00 AM - 10.00 PM, Monday – Sunday</span>
         </button>
         <a href="https://web.facebook.com/redkingcakes" target="_blank" rel="noopener noreferrer"
           class="w-full text-center py-2.5 rounded-xl bg-[#1877F2] text-white font-bold text-sm flex items-center justify-center gap-2 shadow-sm">
@@ -487,7 +487,7 @@
               <p class="text-xs text-brand-subtle">Nikaweratiya Loved</p>
             </div>
             <div>
-              <p class="font-serif-display font-bold text-lg sm:text-xl text-brand-espresso">24/7 Service</p>
+              <p class="font-serif-display font-bold text-lg sm:text-xl text-brand-espresso">8.00 AM - 10.00 PM</p>
               <p class="text-xs text-brand-subtle">Advance Order Care</p>
             </div>
             <div>
@@ -2851,7 +2851,7 @@
               <button type="button" id="btn-set-open" onclick="selectStoreStatus(true)"
                 class="py-3 px-3 rounded-2xl border-2 font-bold text-xs sm:text-sm flex items-center justify-center gap-2 transition-all border-emerald-500 bg-emerald-50 text-emerald-800 shadow-xs">
                 <span class="w-2.5 h-2.5 rounded-full bg-emerald-500"></span>
-                <span>OPEN (24/7)</span>
+                <span>OPEN (8.00 AM - 10.00 PM)</span>
               </button>
               <button type="button" id="btn-set-closed" onclick="selectStoreStatus(false)"
                 class="py-3 px-3 rounded-2xl border-2 font-bold text-xs sm:text-sm flex items-center justify-center gap-2 transition-all border-gray-200 bg-white text-gray-600 hover:border-rose-400">
@@ -3023,7 +3023,7 @@
             <div class="flex items-center justify-between">
               <div class="flex items-center gap-2 text-emerald-400 text-xs font-bold" id="footer-status-indicator">
                 <span class="w-2 h-2 rounded-full bg-emerald-400 animate-ping" id="footer-status-dot"></span>
-                <span id="footer-status-text">Open 24 Hours, Monday – Sunday</span>
+                <span id="footer-status-text">Open 8.00 AM - 10.00 PM, Monday – Sunday</span>
               </div>
               <button type="button" onclick="openAdminModal()"
                 class="text-[11px] text-brand-gold hover:text-white underline cursor-pointer flex items-center gap-1"
@@ -5366,9 +5366,9 @@
       if (headerBadge && headerText && headerDot) {
         if (isOpen) {
           headerBadge.className = "flex items-center gap-2 px-3 py-1.5 rounded-full bg-emerald-50 border border-emerald-200/60 text-emerald-800 text-xs font-semibold hover:bg-emerald-100 transition-all cursor-pointer shadow-xs select-none";
-          headerBadge.title = "Store Status: Open 24/7 (Click for Admin Controls)";
+          headerBadge.title = "Store Status: Open 8.00 AM - 10.00 PM (Click for Admin Controls)";
           headerDot.innerHTML = '<span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-emerald-400 opacity-75"></span><span class="relative inline-flex rounded-full h-2.5 w-2.5 bg-emerald-500"></span>';
-          headerText.textContent = "Open 24/7";
+          headerText.textContent = "Open 8.00 AM - 10.00 PM";
         } else {
           headerBadge.className = "flex items-center gap-2 px-3 py-1.5 rounded-full bg-rose-50 border border-rose-300 text-rose-800 text-xs font-semibold hover:bg-rose-100 transition-all cursor-pointer shadow-xs select-none";
           headerBadge.title = "Store Status: Closed Today (Click for Admin Controls)";
@@ -5385,7 +5385,7 @@
         if (isOpen) {
           mobileBadge.className = "flex items-center gap-2 text-emerald-800 text-xs font-semibold text-left select-none cursor-pointer";
           mobileDot.className = "inline-block w-2.5 h-2.5 rounded-full bg-emerald-500";
-          mobileText.textContent = "Bakery Open 24 Hours, Monday – Sunday";
+          mobileText.textContent = "Bakery Open 8.00 AM - 10.00 PM, Monday – Sunday";
         } else {
           mobileBadge.className = "flex items-center gap-2 text-rose-700 text-xs font-bold text-left select-none cursor-pointer";
           mobileDot.className = "inline-block w-2.5 h-2.5 rounded-full bg-rose-500";
@@ -5414,8 +5414,8 @@
         if (isOpen) {
           footerIndicator.className = "flex items-center gap-2 text-emerald-400 text-xs font-bold";
           if (footerDot) footerDot.className = "w-2 h-2 rounded-full bg-emerald-400 animate-ping";
-          footerText.textContent = "Open 24 Hours, Monday – Sunday";
-          if (footerNotice) footerNotice.textContent = "Walk-in, direct pickup & 24/7 delivery services active";
+          footerText.textContent = "Open 8.00 AM - 10.00 PM, Monday – Sunday";
+          if (footerNotice) footerNotice.textContent = "Walk-in, direct pickup & delivery services active (8.00 AM - 10.00 PM)";
         } else {
           footerIndicator.className = "flex items-center gap-2 text-rose-400 text-xs font-bold";
           if (footerDot) footerDot.className = "w-2 h-2 rounded-full bg-rose-400";
@@ -6501,7 +6501,7 @@
       if (localStorage.getItem('redking_github_pat')) {
         publishSiteDataToGitHub(false);
       }
-      alert(`✓ Store status updated: ${newStatus.isOpen ? 'OPEN (24/7)' : 'CLOSED TODAY'}`);
+      alert(`✓ Store status updated: ${newStatus.isOpen ? 'OPEN (8.00 AM - 10.00 PM)' : 'CLOSED TODAY'}`);
     }
 
     // Keyboard shortcut: Ctrl + Shift + A opens Admin Portal
