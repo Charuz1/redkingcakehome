@@ -5823,7 +5823,7 @@
       return {
         catalogOverrides: getCatalogOverrides(),
         deletedCakes: getDeletedCakeIds(),
-        customCakes: getCustomCakes().filter(c => !String(c.image || '').startsWith('data:') || String(c.image || '').length < 300000),
+        customCakes: getCustomCakes().filter(c => !String(c.image || '').startsWith('data:') || String(c.image || '').length < 1000000),
         storeStatus: getStoreStatus(),
         adminPasswordHash: getStoredAdminPwdHash(),
         updatedAt: new Date().toISOString()
@@ -5966,7 +5966,7 @@
         const img = new Image();
         img.onload = function () {
           const canvas = document.createElement('canvas');
-          const maxDim = 900;
+          const maxDim = 750;
           let width = img.width;
           let height = img.height;
 
@@ -5983,7 +5983,7 @@
           const ctx = canvas.getContext('2d');
           ctx.drawImage(img, 0, 0, width, height);
 
-          adminSelectedPhotoDataUrl = canvas.toDataURL('image/jpeg', 0.82);
+          adminSelectedPhotoDataUrl = canvas.toDataURL('image/jpeg', 0.75);
 
           // Update preview UI
           document.getElementById('admin-drop-prompt')?.classList.add('hidden');
@@ -6047,13 +6047,18 @@
         localStorage.setItem('redking_custom_cakes', JSON.stringify(customCakes));
         cakeCatalog = getMergedCakeCatalog();
 
-        filterCakes();
+        filterCakes(currentGalleryCategory || 'all');
         renderAdminUploadedList();
         removeAdminSelectedPhoto();
         document.getElementById('admin-add-photo-form')?.reset();
         handleAdminCategoryChange();
 
-        alert('✓ Success! Your new daily cake photo has been published to the live Gallery.');
+        if (localStorage.getItem('redking_github_pat')) {
+          publishSiteDataToGitHub(false);
+          alert('✓ Success! Photo added & publishing live to all customers!');
+        } else {
+          alert('✓ Photo added locally!\n\nTo show this photo on customers\' phones, go to "Security & Sync" tab and save your GitHub Token once (or click "Publish Changes Live Now").');
+        }
       } catch (err) {
         console.error('Error saving cake photo:', err);
         alert('Storage quota reached. Please delete an older custom photo from "Manage Photos" tab.');
@@ -6371,6 +6376,9 @@
       }
 
       refreshCakeCatalog();
+      if (localStorage.getItem('redking_github_pat')) {
+        publishSiteDataToGitHub(false);
+      }
       alert(`✓ ${label} has been removed from the gallery.`);
     }
 
