@@ -880,15 +880,26 @@
             <p class="text-xs text-brand-subtle mt-1">Unforgettable car boot decoration, lights &amp; celebration setup.</p>
 
             <div class="my-5">
-              <span class="text-xs uppercase font-bold tracking-wider text-brand-subtle block">Starting From (සිට)</span>
               <span class="text-3xl sm:text-4xl font-extrabold text-brand-crimson">LKR 14,999/-</span>
-              <span class="text-xs text-brand-subtle block mt-1">LKR 14,999/- සිට ඉහළට</span>
+              <span class="text-xs text-brand-subtle block mt-1">Car Boot Surprise Setup</span>
             </div>
 
             <ul class="space-y-2.5 text-xs sm:text-sm text-brand-espresso">
               <li class="flex items-start gap-2.5">
                 <span class="text-brand-whatsapp font-bold">✓</span>
-                <span><strong>Celebration Cake</strong> (Custom birthday drip / themed cake)</span>
+                <span><strong>Celebration Cake</strong> (1kg Simple Vanilla cake)</span>
+              </li>
+              <li class="flex items-start gap-2.5">
+                <span class="text-brand-whatsapp font-bold">✓</span>
+                <span><strong>Custom Photo Mug</strong> (High-quality ceramic personalized print)</span>
+              </li>
+              <li class="flex items-start gap-2.5">
+                <span class="text-brand-whatsapp font-bold">✓</span>
+                <span><strong>Photo Frame (10×15)</strong> (Premium large wall/table portrait)</span>
+              </li>
+              <li class="flex items-start gap-2.5">
+                <span class="text-brand-whatsapp font-bold">✓</span>
+                <span>Custom name lettering included</span>
               </li>
               <li class="flex items-start gap-2.5">
                 <span class="text-brand-whatsapp font-bold">✓</span>
@@ -942,7 +953,7 @@
       </div>
 
       <!-- VISUAL CATEGORY SHOWCASE CARDS (Click to filter) -->
-      <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-3.5 mb-8">
+      <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 gap-3.5 mb-8">
         <!-- Card 1: Premium Quality (Tall Cakes) -->
         <button type="button" onclick="filterCakes('premium'); scrollToGrid();" id="cat-card-premium"
           class="category-card group text-left rounded-2xl overflow-hidden glass-card p-3 border-2 border-brand-gold/20 hover:border-brand-crimson card-elevate transition-all bg-white shadow-xs cursor-pointer">
@@ -1047,7 +1058,7 @@
 
         <!-- Card 5: Combos & Gift Packs -->
         <button type="button" onclick="filterCakes('combo'); scrollToGrid();" id="cat-card-combo"
-          class="category-card col-span-2 sm:col-span-1 group text-left rounded-2xl overflow-hidden glass-card p-3 border-2 border-brand-gold/20 hover:border-brand-crimson card-elevate transition-all bg-white shadow-xs cursor-pointer">
+          class="category-card group text-left rounded-2xl overflow-hidden glass-card p-3 border-2 border-brand-gold/20 hover:border-brand-crimson card-elevate transition-all bg-white shadow-xs cursor-pointer">
           <div class="aspect-square rounded-xl overflow-hidden mb-2.5 bg-brand-cream relative">
             <img src="images/combo-rose-bouquet-cake-box.jpg" alt="Combo & Gift Packs"
               class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700">
@@ -1068,6 +1079,30 @@
               Combos & Gifts</p>
           </div>
           <p class="text-[10px] text-brand-subtle mt-0.5">Hampers, Mugs & Frames</p>
+        </button>
+
+        <!-- Card 6: Vehicle Surprise -->
+        <button type="button" onclick="filterCakes('vehicle'); scrollToGrid();" id="cat-card-vehicle"
+          class="category-card group text-left rounded-2xl overflow-hidden glass-card p-3 border-2 border-brand-gold/20 hover:border-brand-crimson card-elevate transition-all bg-white shadow-xs cursor-pointer">
+          <div class="aspect-square rounded-xl overflow-hidden mb-2.5 bg-brand-cream relative">
+            <img src="images/vehicle-surprise-1.jpg" alt="Vehicle Surprise Setup"
+              class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700">
+            <span
+              class="absolute bottom-1.5 left-1.5 px-2 py-0.5 rounded-md bg-brand-espresso text-white text-[10px] font-bold shadow-xs">3
+              Setups</span>
+          </div>
+          <div class="flex items-center gap-1.5">
+            <svg class="w-4 h-4 text-brand-crimson" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+              stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M5 17h14v-5l-2-5H7l-2 5v5z" />
+              <circle cx="7.5" cy="17.5" r="1.5" />
+              <circle cx="16.5" cy="17.5" r="1.5" />
+            </svg>
+            <p
+              class="font-serif-display font-bold text-xs sm:text-sm text-brand-espresso group-hover:text-brand-crimson transition-colors truncate">
+              Vehicle Surprise</p>
+          </div>
+          <p class="text-[10px] text-brand-subtle mt-0.5">Car Boot &amp; Party Lights</p>
         </button>
       </div>
 
@@ -1160,6 +1195,17 @@
           </svg>
           <span>Combos & Gifts</span>
           <span class="text-[11px] text-brand-subtle">(8)</span>
+        </button>
+        <button onclick="filterCakes('vehicle')" data-cat="vehicle"
+          class="category-btn px-4 sm:px-5 py-2.5 rounded-full text-xs sm:text-sm font-semibold transition-all bg-white border border-brand-gold/25 text-brand-espresso hover:bg-brand-cream flex items-center gap-1.5">
+          <svg class="w-3.5 h-3.5 text-brand-crimson" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+            stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M5 17h14v-5l-2-5H7l-2 5v5z" />
+            <circle cx="7.5" cy="17.5" r="1.5" />
+            <circle cx="16.5" cy="17.5" r="1.5" />
+          </svg>
+          <span>Vehicle Surprise</span>
+          <span class="text-[11px] text-brand-crimson font-bold">(Rs. 14,999+)</span>
         </button>
       </div>
 
@@ -1305,6 +1351,7 @@
                         5,500+)</option>
                       <option value="Birthday Cake">Birthday Cakes (Ribbon / Butter / Sponges)</option>
                       <option value="Combo & Gift Pack">Deluxe Combos & Gift Hampers (Mugs, Frames & Gifts)</option>
+                      <option value="Vehicle Surprise">Vehicle Surprise (Car Boot Decoration - LKR 14,999+)</option>
                       <option value="Custom Bespoke Design">Custom Design from My Photo</option>
                     </select>
                   </div>
@@ -2929,6 +2976,7 @@
                   <option value="wedding">Wedding & Bride-to-Be (Royal Tiers - Rs. 5,500+)</option>
                   <option value="birthday">Birthday Cake (Sponges & Ribbons)</option>
                   <option value="combos">Combos & Gift Packs (Mugs, Frames & Bouquets)</option>
+                  <option value="vehicle">Vehicle Surprise (Car Boot Decoration - LKR 14,999+)</option>
                 </select>
               </div>
 
@@ -3940,6 +3988,39 @@
         badge: 'Amma Special',
         description: 'Textured horizontal pastel lavender ribbed buttercream gateau with lush rosette borders, silver pearls, and Happy Birthday Amma topper.',
         image: 'images/cake-lavender-amma.jpg'
+      },
+      {
+        id: 'vehicle-surprise-1',
+        refCode: '202701',
+        title: 'Car Boot Surprise — Chocolate Drip & Keepsake Setup',
+        category: 'vehicle',
+        formCategory: 'Vehicle Surprise',
+        price: 'LKR 14,999+',
+        badge: 'Vehicle Surprise',
+        description: 'Complete car boot celebration setup with 1kg celebration cake, custom photo mug, 10x15 photo frame, red & gold balloons, LED candles and disco party lighting.',
+        image: 'images/vehicle-surprise-1.jpg'
+      },
+      {
+        id: 'vehicle-surprise-2',
+        refCode: '202702',
+        title: 'Car Boot Surprise — Birthday Banner & Lighting Edition',
+        category: 'vehicle',
+        formCategory: 'Vehicle Surprise',
+        price: 'LKR 14,999+',
+        badge: 'Vehicle Surprise',
+        description: 'Full vehicle trunk decoration featuring Happy Birthday banner, glowing party lights, balloons, celebration cake, photo mug and framed portrait.',
+        image: 'images/vehicle-surprise-2.jpg'
+      },
+      {
+        id: 'vehicle-surprise-3',
+        refCode: '202703',
+        title: 'Car Boot Surprise — Deluxe Cake & Candlelight View',
+        category: 'vehicle',
+        formCategory: 'Vehicle Surprise',
+        price: 'LKR 14,999+',
+        badge: 'Vehicle Surprise',
+        description: 'Close-up luxury vehicle surprise arrangement with chocolate drip birthday cake, Happy Birthday topper, custom photo mug, LED candles and red-gold balloons.',
+        image: 'images/vehicle-surprise-3.jpg'
       }
     ];
 
@@ -4114,6 +4195,7 @@
         case 'wedding': return 'Wedding & Bride-to-Be';
         case 'birthday': return 'Birthday Celebration';
         case 'combo': return 'Deluxe Hamper & Combo';
+        case 'vehicle': return 'Vehicle Surprise';
         default: return 'Bakery Creation';
       }
     }
@@ -4448,7 +4530,7 @@
       const notesInput = document.getElementById('cake-notes');
 
       if (catSelect) {
-        catSelect.value = 'Combo & Gift Pack';
+        catSelect.value = packageName.toLowerCase().includes('vehicle surprise') ? 'Vehicle Surprise' : 'Combo & Gift Pack';
       }
 
       if (sizeSelect) {
@@ -6258,6 +6340,9 @@
       } else if (cat === 'combos') {
         if (priceInput) priceInput.value = "LKR 4,999/-";
         if (badgeInput) badgeInput.value = "Celebration Hamper";
+      } else if (cat === 'vehicle') {
+        if (priceInput) priceInput.value = "LKR 14,999+";
+        if (badgeInput) badgeInput.value = "Vehicle Surprise";
       }
     }
 
@@ -6331,6 +6416,7 @@
       if (category === 'wedding') formCat = 'Wedding & Bride-to-Be Cake';
       if (category === 'birthday') formCat = 'Birthday Cake';
       if (category === 'combos') formCat = 'Combo & Gift Pack';
+      if (category === 'vehicle') formCat = 'Vehicle Surprise';
 
       const assignedRef = getNextRefCode(category);
       const newCake = {
@@ -6387,7 +6473,8 @@
         design: { min: 202640, max: 202659 },
         birthday: { min: 202660, max: 202679 },
         combo: { min: 202680, max: 202699 },
-        combos: { min: 202680, max: 202699 }
+        combos: { min: 202680, max: 202699 },
+        vehicle: { min: 202701, max: 202729 }
       };
 
       const range = ranges[category] || { min: 202601, max: 202699 };
