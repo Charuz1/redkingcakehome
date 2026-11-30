@@ -75,6 +75,26 @@
     "cake-burgundy-roses": {
       "price": "LKR 5500",
       "badge": "Wedding Classic"
+    },
+    "cake-mrmrs-ivory-tall": {
+      "price": "LKR 5,500",
+      "badge": "Wedding Elegance"
+    },
+    "cake-turquoise-mint": {
+      "price": "LKR 5500",
+      "badge": "Modern Romance"
+    },
+    "cake-mrmrs-silver-roses": {
+      "price": "LKR 5500",
+      "badge": "Silver Anniversary"
+    },
+    "cake-red-roses": {
+      "price": "LKR 3800",
+      "badge": "Romance Special"
+    },
+    "cake-heart-roses": {
+      "price": "LKR 4000",
+      "badge": "Heart Special"
     }
   },
   "deletedCakes": [],
@@ -84,5 +104,5 @@
     "notice": ""
   },
   "adminPasswordHash": "2c28bfc6d989f3ccb6c367d85157a39b726a3666eb8fc0dec60ed06a3b364e86",
-  "updatedAt": "2026-11-30T09:39:13.806Z"
+  "updatedAt": "2026-11-30T09:40:16.636Z"
 }
