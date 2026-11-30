@@ -676,7 +676,7 @@
         </p>
       </div>
 
-      <div class="grid grid-cols-1 md:grid-cols-3 gap-8 items-stretch">
+      <div class="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-4 gap-6 items-stretch">
 
         <!-- Package 1: LKR 4,999/- Package -->
         <div
@@ -836,6 +836,82 @@
           <button onclick="quickSelectPackage('Customizable Hamper (Bouquet, Mug, Frame, Teddy)', 'Custom Pricing')"
             class="mt-7 w-full py-3 rounded-xl bg-white border-2 border-brand-gold text-brand-gold hover:bg-brand-gold hover:text-white font-bold text-sm transition-all shadow-sm">
             Customize This Package
+          </button>
+        </div>
+
+        <!-- Package 4: Vehicle Surprise Package (From LKR 14,999/-) -->
+        <div
+          class="glass-card rounded-3xl p-6 sm:p-7 flex flex-col justify-between card-elevate relative overflow-hidden border border-brand-crimson/30">
+          <div>
+            <div class="relative rounded-2xl overflow-hidden aspect-[4/3] mb-2.5 bg-brand-cream shadow-inner group">
+              <img id="vehicle-surprise-preview" src="images/vehicle-surprise-1.jpg"
+                alt="Vehicle Surprise Package - Car Boot Decoration"
+                class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+                onerror="this.src='images/combo-rose-bouquet-cake-box.jpg'">
+              <span
+                class="absolute top-2.5 left-2.5 px-2.5 py-1 rounded-full bg-brand-espresso/85 backdrop-blur-md text-white text-[10px] font-bold uppercase tracking-wider">
+                Car Boot Surprise
+              </span>
+            </div>
+
+            <!-- Vehicle Surprise Photo Thumbnails -->
+            <div class="grid grid-cols-3 gap-1.5 mb-4">
+              <button type="button"
+                onclick="document.getElementById('vehicle-surprise-preview').src='images/vehicle-surprise-1.jpg'"
+                class="rounded-lg overflow-hidden aspect-[4/3] border-2 border-brand-crimson/50 hover:border-brand-crimson transition-all">
+                <img src="images/vehicle-surprise-1.jpg" alt="Vehicle Surprise Setup 1"
+                  class="w-full h-full object-cover">
+              </button>
+              <button type="button"
+                onclick="document.getElementById('vehicle-surprise-preview').src='images/vehicle-surprise-2.jpg'"
+                class="rounded-lg overflow-hidden aspect-[4/3] border border-brand-gold/30 hover:border-brand-crimson transition-all">
+                <img src="images/vehicle-surprise-2.jpg" alt="Vehicle Surprise Setup 2"
+                  class="w-full h-full object-cover">
+              </button>
+              <button type="button"
+                onclick="document.getElementById('vehicle-surprise-preview').src='images/vehicle-surprise-3.jpg'"
+                class="rounded-lg overflow-hidden aspect-[4/3] border border-brand-gold/30 hover:border-brand-crimson transition-all">
+                <img src="images/vehicle-surprise-3.jpg" alt="Vehicle Surprise Setup 3"
+                  class="w-full h-full object-cover">
+              </button>
+            </div>
+
+            <h3 class="font-serif-display text-2xl font-bold text-brand-espresso">Vehicle Surprise</h3>
+            <p class="text-xs text-brand-subtle mt-1">Unforgettable car boot decoration, lights &amp; celebration setup.</p>
+
+            <div class="my-5">
+              <span class="text-xs uppercase font-bold tracking-wider text-brand-subtle block">Starting From (සිට)</span>
+              <span class="text-3xl sm:text-4xl font-extrabold text-brand-crimson">LKR 14,999/-</span>
+              <span class="text-xs text-brand-subtle block mt-1">LKR 14,999/- සිට ඉහළට</span>
+            </div>
+
+            <ul class="space-y-2.5 text-xs sm:text-sm text-brand-espresso">
+              <li class="flex items-start gap-2.5">
+                <span class="text-brand-whatsapp font-bold">✓</span>
+                <span><strong>Celebration Cake</strong> (Custom birthday drip / themed cake)</span>
+              </li>
+              <li class="flex items-start gap-2.5">
+                <span class="text-brand-whatsapp font-bold">✓</span>
+                <span><strong>Vehicle Boot Decoration</strong> (Balloons, Happy Birthday banner &amp; tinsel)</span>
+              </li>
+              <li class="flex items-start gap-2.5">
+                <span class="text-brand-whatsapp font-bold">✓</span>
+                <span><strong>Party Lighting</strong> (LED candles, disco &amp; fairy lights setup)</span>
+              </li>
+              <li class="flex items-start gap-2.5">
+                <span class="text-brand-whatsapp font-bold">✓</span>
+                <span><strong>Custom Photo Mug &amp; Photo Frame</strong> (Personalized keepsakes)</span>
+              </li>
+              <li class="flex items-start gap-2.5">
+                <span class="text-brand-whatsapp font-bold">✓</span>
+                <span>Fully customizable setup to match your budget</span>
+              </li>
+            </ul>
+          </div>
+
+          <button onclick="quickSelectPackage('Vehicle Surprise Package (From LKR 14,999)', 'LKR 14,999+')"
+            class="mt-7 w-full py-3 rounded-xl bg-brand-espresso hover:bg-brand-crimson text-white font-bold text-sm transition-all shadow-sm">
+            Select Vehicle Surprise
           </button>
         </div>
 
@@ -1248,6 +1324,8 @@
                         2: 1kg Cake + 10×15 Frame + Mug (LKR 6,999)</option>
                       <option value="Customizable Hamper (Bouquet, Mug, Frame, Teddy)">Customizable Pack 3: Bouquet,
                         Mug, Frame, Teddy</option>
+                      <option value="Vehicle Surprise Package (From LKR 14,999)">Vehicle Surprise Package (From LKR
+                        14,999)</option>
                       <option value="Premium Quality Tall Drip (LKR 5,500 - 7,500+)">Premium Quality Tall Drip / Barrel
                         Cake (Rs. 5,500+)</option>
                       <option value="3D Sculpted Design Cake (LKR 4,500 - 8,000+)">3D Sculpted Design Cake (Rs. 4,500+)
@@ -1963,12 +2041,12 @@
 
                         <div
                           class="flex flex-col sm:flex-row items-center gap-4 bg-amber-50/40 p-3 rounded-xl border border-brand-gold/15">
-                          <!-- Bank Details Graphic preview with zoom modal trigger -->
-                          <div class="relative group cursor-pointer flex-shrink-0" onclick="openPaymentQRModal()"
-                            title="Click to view full graphic">
+                          <!-- LankaQR Code preview with zoom modal trigger -->
+                          <div class="relative group cursor-pointer flex-shrink-0" onclick="openPaymentQRModal('qr')"
+                            title="Click to view full LankaQR code">
                             <div
-                              class="w-36 h-24 sm:w-44 sm:h-28 rounded-xl overflow-hidden border-2 border-brand-gold/40 bg-white shadow-xs p-1 flex items-center justify-center">
-                              <img src="images/bank-details-clean.jpg" alt="Official Red King Cake Bank Details"
+                              class="w-36 h-36 sm:w-40 sm:h-40 rounded-xl overflow-hidden border-2 border-brand-gold/40 bg-white shadow-xs p-1.5 flex items-center justify-center">
+                              <img src="images/lanka-qr.jpg" alt="Official Red King Cake LankaQR Code"
                                 class="w-full h-full object-contain">
                             </div>
                             <span
@@ -1984,23 +2062,23 @@
 
                           <!-- Instructions & Details -->
                           <div class="space-y-1.5 text-xs text-brand-espresso flex-1 text-center sm:text-left">
-                            <p class="font-bold text-brand-espresso">Account Holder: <span
-                                class="font-mono text-brand-crimson font-extrabold">R.M.C.K.M. Rasnayaka</span></p>
+                            <p class="font-bold text-brand-espresso">Merchant: <span
+                                class="font-mono text-brand-crimson font-extrabold">RMCKM RASNAYAKA</span></p>
+                            <p class="text-[11px] font-mono text-brand-espresso">Ref: <strong>005000154998270</strong> • ID: <strong>40107190</strong></p>
                             <p class="text-[11px] text-brand-subtle leading-relaxed">
-                              Deposit your advance directly to our verified accounts at <strong>Bank of Ceylon (BOC
-                                Anamduwa)</strong> or <strong>Sampath Bank (Nikaweratiya)</strong>.
+                              Scan with any Sri Lankan Bank App, Frimi, Solo, or LankaQR wallet to pay your advance instantly.
                             </p>
                             <div class="pt-1 flex flex-wrap gap-2 justify-center sm:justify-start">
-                              <button type="button" onclick="openPaymentQRModal()"
+                              <button type="button" onclick="openPaymentQRModal('qr')"
                                 class="px-3 py-1.5 rounded-lg bg-brand-crimson hover:bg-brand-dark text-white text-[11px] font-bold shadow-xs transition-all flex items-center gap-1.5">
                                 <svg class="w-3 h-3 inline-block" viewBox="0 0 24 24" fill="none" stroke="currentColor"
                                   stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
                                   <circle cx="11" cy="11" r="7" />
                                   <line x1="21" y1="21" x2="16.65" y2="16.65" />
                                 </svg>
-                                <span>View Full Graphic</span>
+                                <span>View Full LankaQR</span>
                               </button>
-                              <a href="images/bank-details-clean.jpg" download="RedKingCake-Bank-Details.jpg"
+                              <a href="images/lanka-qr.jpg" download="RedKingCake-LankaQR.jpg"
                                 class="px-3 py-1.5 rounded-lg bg-gray-100 hover:bg-gray-200 text-brand-espresso text-[11px] font-semibold transition-all flex items-center gap-1.5">
                                 <svg class="w-3 h-3 inline-block" viewBox="0 0 24 24" fill="none" stroke="currentColor"
                                   stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
@@ -2008,7 +2086,7 @@
                                   <polyline points="7 10 12 15 17 10" />
                                   <line x1="12" y1="15" x2="12" y2="3" />
                                 </svg>
-                                <span>Save Image</span>
+                                <span>Save QR Image</span>
                               </a>
                             </div>
                           </div>
@@ -2496,25 +2574,25 @@
             <line x1="2" y1="17" x2="22" y2="17" />
             <line x1="1" y1="21" x2="23" y2="21" />
           </svg>
-          <span>Official Bakery Bank Transfer Details</span>
+          <span id="payment-qr-modal-title">Official Bakery Bank Transfer Details</span>
         </h4>
         <button onclick="closePaymentQRModal()"
           class="w-8 h-8 rounded-full bg-gray-100 hover:bg-gray-200 text-brand-subtle flex items-center justify-center text-sm font-bold">✕</button>
       </div>
 
       <div class="rounded-2xl overflow-hidden border border-brand-gold/30 p-2 bg-amber-50/30">
-        <img src="images/bank-details-clean.jpg" alt="Official Bank Transfer Details - Red King Cake"
+        <img id="payment-qr-modal-img" src="images/bank-details-clean.jpg" alt="Official Bank Transfer Details - Red King Cake"
           class="w-full max-h-[65vh] object-contain rounded-xl mx-auto shadow-sm">
       </div>
 
       <div class="text-xs text-brand-espresso space-y-1">
         <p class="font-bold">Account Holder: <span class="text-brand-crimson font-mono font-extrabold">R.M.C.K.M.
             Rasnayaka</span></p>
-        <p class="text-[11px] text-brand-subtle">Bank of Ceylon (BOC) Anamduwa & Sampath Bank Nikaweratiya</p>
+        <p id="payment-qr-modal-sub" class="text-[11px] text-brand-subtle">Bank of Ceylon (BOC) Anamduwa & Sampath Bank Nikaweratiya</p>
       </div>
 
       <div class="pt-2 flex gap-3 justify-center">
-        <a href="images/bank-details-clean.jpg" download="RedKingCake-Bank-Details.jpg"
+        <a id="payment-qr-modal-dl" href="images/bank-details-clean.jpg" download="RedKingCake-Bank-Details.jpg"
           class="px-5 py-2.5 rounded-xl bg-brand-crimson hover:bg-brand-dark text-white font-bold text-xs transition-all shadow-md flex items-center gap-1.5">
           <svg class="w-3.5 h-3.5 inline-block" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
             stroke-linecap="round" stroke-linejoin="round">
@@ -2522,7 +2600,7 @@
             <polyline points="7 10 12 15 17 10" />
             <line x1="12" y1="15" x2="12" y2="3" />
           </svg>
-          <span>Save Bank Details</span>
+          <span id="payment-qr-modal-dl-text">Save Bank Details</span>
         </a>
         <button onclick="closePaymentQRModal()"
           class="px-5 py-2.5 rounded-xl bg-gray-100 hover:bg-gray-200 text-brand-espresso font-semibold text-xs transition-all">
@@ -4381,7 +4459,8 @@
           if (optVal.includes(pkgLower) ||
             (pkgLower.includes('package 1') && optVal.includes('pack 1')) ||
             (pkgLower.includes('package 2') && optVal.includes('pack 2')) ||
-            (pkgLower.includes('hamper') && optVal.includes('hamper'))) {
+            (pkgLower.includes('hamper') && optVal.includes('hamper')) ||
+            (pkgLower.includes('vehicle surprise') && optVal.includes('vehicle surprise'))) {
             sizeSelect.selectedIndex = i;
             matched = true;
             break;
@@ -5145,8 +5224,26 @@
       copyAccountNumber('74216553', document.getElementById('copy-bank-btn'));
     }
 
-    function openPaymentQRModal() {
+    function openPaymentQRModal(mode = 'bank') {
       const modal = document.getElementById('payment-qr-modal');
+      const title = document.getElementById('payment-qr-modal-title');
+      const img = document.getElementById('payment-qr-modal-img');
+      const sub = document.getElementById('payment-qr-modal-sub');
+      const dl = document.getElementById('payment-qr-modal-dl');
+      const dlText = document.getElementById('payment-qr-modal-dl-text');
+      if (mode === 'qr') {
+        if (title) title.textContent = 'LankaQR Scan & Pay — Red King Cake';
+        if (img) { img.src = 'images/lanka-qr.jpg'; img.alt = 'Official LankaQR Code - Red King Cake'; }
+        if (sub) sub.textContent = 'Ref: 005000154998270 • ID: 40107190 (Scan with any LankaQR Bank App)';
+        if (dl) { dl.href = 'images/lanka-qr.jpg'; dl.download = 'RedKingCake-LankaQR.jpg'; }
+        if (dlText) dlText.textContent = 'Save LankaQR Image';
+      } else {
+        if (title) title.textContent = 'Official Bakery Bank Transfer Details';
+        if (img) { img.src = 'images/bank-details-clean.jpg'; img.alt = 'Official Bank Transfer Details - Red King Cake'; }
+        if (sub) sub.textContent = 'Bank of Ceylon (BOC) Anamduwa & Sampath Bank Nikaweratiya';
+        if (dl) { dl.href = 'images/bank-details-clean.jpg'; dl.download = 'RedKingCake-Bank-Details.jpg'; }
+        if (dlText) dlText.textContent = 'Save Bank Details';
+      }
       if (modal) modal.classList.remove('hidden');
     }
 
