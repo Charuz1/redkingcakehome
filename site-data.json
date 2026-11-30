@@ -47,6 +47,14 @@
     "cake-blue-van": {
       "price": "LKR 4500",
       "badge": "3D Design Cake"
+    },
+    "cake-army-commando": {
+      "price": "LKR 5500",
+      "badge": "3D Design Cake"
+    },
+    "cake-gym-fitness": {
+      "price": "LKR 5000",
+      "badge": "3D Design Cake"
     }
   },
   "deletedCakes": [],
@@ -56,5 +64,5 @@
     "notice": ""
   },
   "adminPasswordHash": "2c28bfc6d989f3ccb6c367d85157a39b726a3666eb8fc0dec60ed06a3b364e86",
-  "updatedAt": "2026-11-30T09:36:57.741Z"
+  "updatedAt": "2026-11-30T09:38:09.818Z"
 }
