@@ -119,6 +119,22 @@
     "combo-thaththa-husband": {
       "price": "LKR 4,999",
       "badge": "Father & Husband Special"
+    },
+    "cake-fudge-ganache": {
+      "price": "LKR 2800",
+      "badge": "Choc Lover Bestseller"
+    },
+    "cake-brownies-platter": {
+      "price": "LKR 2500",
+      "badge": "Party Platter"
+    },
+    "cake-duo-twin": {
+      "price": "LKR 3500",
+      "badge": "Twin Special Duo"
+    },
+    "cake-lavender-amma": {
+      "price": "LKR 4800",
+      "badge": "Amma Special"
     }
   },
   "deletedCakes": [],
@@ -128,5 +144,5 @@
     "notice": ""
   },
   "adminPasswordHash": "2c28bfc6d989f3ccb6c367d85157a39b726a3666eb8fc0dec60ed06a3b364e86",
-  "updatedAt": "2026-11-30T09:41:21.632Z"
+  "updatedAt": "2026-11-30T09:42:25.459Z"
 }
