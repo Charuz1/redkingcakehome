@@ -1,0 +1,11 @@
+{
+  "catalogOverrides": {},
+  "deletedCakes": [],
+  "customCakes": [],
+  "storeStatus": {
+    "isOpen": true,
+    "notice": ""
+  },
+  "adminPasswordHash": "2c28bfc6d989f3ccb6c367d85157a39b726a3666eb8fc0dec60ed06a3b364e86",
+  "updatedAt": "2026-11-30T09:43:00+05:30"
+}
