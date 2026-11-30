@@ -135,6 +135,18 @@
     "cake-lavender-amma": {
       "price": "LKR 4800",
       "badge": "Amma Special"
+    },
+    "vehicle-surprise-1": {
+      "price": "LKR 14,999",
+      "badge": "Vehicle Surprise"
+    },
+    "vehicle-surprise-2": {
+      "price": "LKR 19,999",
+      "badge": "Vehicle Surprise"
+    },
+    "vehicle-surprise-3": {
+      "price": "LKR 29,999",
+      "badge": "Vehicle Surprise"
     }
   },
   "deletedCakes": [],
@@ -144,5 +156,5 @@
     "notice": ""
   },
   "adminPasswordHash": "2c28bfc6d989f3ccb6c367d85157a39b726a3666eb8fc0dec60ed06a3b364e86",
-  "updatedAt": "2026-11-30T10:51:39.342Z"
+  "updatedAt": "2026-11-30T10:52:43.968Z"
 }
