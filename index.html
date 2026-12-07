@@ -1369,7 +1369,7 @@
                       <option value="3D Design Cake">Design Cake (3D Sculpted & Character - Rs. 4,500+)</option>
                       <option value="Wedding & Bride-to-Be Cake">Wedding & Bride-to-Be Cake (Royal Tiers & Floral - Rs.
                         5,500+)</option>
-                      <option value="Birthday Cake">Kids Cakes (Ribbon / Butter / Sponges)</option>
+                      <option value="Kids Cake">Kids Cakes (Ribbon / Butter / Sponges)</option>
                       <option value="Combo & Gift Pack">Deluxe Combos & Gift Hampers (Mugs, Frames & Gifts)</option>
                       <option value="Vehicle Surprise">Vehicle Surprise (Car Boot Decoration - LKR 14,999+)</option>
                       <option value="Custom Bespoke Design">Custom Design from My Photo</option>
@@ -2337,7 +2337,7 @@
               <!-- Cake Type -->
               <div class="pt-3 flex justify-between items-start">
                 <span class="text-brand-subtle font-medium">Category:</span>
-                <span id="sum-category" class="font-bold text-brand-crimson text-right">Birthday Cake</span>
+                <span id="sum-category" class="font-bold text-brand-crimson text-right">Kids Cake</span>
               </div>
 
               <!-- Package / Weight -->
@@ -3977,7 +3977,7 @@
         refCode: '202660',
         title: 'Jungle Safari Animals Theme Cake',
         category: 'birthday',
-        formCategory: 'Birthday Cake',
+        formCategory: 'Kids Cake',
         price: 'LKR 5,500',
         badge: 'Kids Favorite',
         description: 'Vibrant jungle safari celebration cake with edible animal cutouts (Lion, Giraffe, Elephant, Panda, Zebra), green grass piping and custom name banner.',
@@ -3988,7 +3988,7 @@
         refCode: '202661',
         title: 'Cute Bunny & Lavender 2nd Birthday',
         category: 'birthday',
-        formCategory: 'Birthday Cake',
+        formCategory: 'Kids Cake',
         price: 'LKR 4,800',
         badge: '1st & 2nd Birthday',
         description: 'Handcrafted 3D sculpted fondant bunny rabbit topper with soft purple floral accents and personalized birthday lettering.',
@@ -3999,7 +3999,7 @@
         refCode: '202662',
         title: 'Barbie Princess Rose Bouquet Cake',
         category: 'birthday',
-        formCategory: 'Birthday Cake',
+        formCategory: 'Kids Cake',
         price: 'LKR 5,200',
         badge: 'Princess Theme',
         description: 'Pure cream cake decorated with deep pink buttercream roses, Barbie princess crown topper, and personalized 3D name plaque.',
@@ -4010,7 +4010,7 @@
         refCode: '202663',
         title: 'Sanushi Girl Balloon Cluster Cake',
         category: 'birthday',
-        formCategory: 'Birthday Cake',
+        formCategory: 'Kids Cake',
         price: 'LKR 5,000',
         badge: 'Trendy Design',
         description: 'Delicate buttercream cake adorned with pastel pink, ivory and ruby balloon spheres, golden leaf flakes, and gold topper.',
@@ -4021,7 +4021,7 @@
         refCode: '202664',
         title: 'Pink Butterfly Gold & Silver Spheres',
         category: 'birthday',
-        formCategory: 'Birthday Cake',
+        formCategory: 'Kids Cake',
         price: 'LKR 5,200',
         badge: 'Butterfly Magic',
         description: 'Soft pink textured buttercream cake topped with metallic gold and chrome silver spheres & 3D golden butterflies.',
@@ -4776,7 +4776,7 @@
         }
         showToast(`"${itemName}" added to your order chit!`);
       } else if (itemType === 'cupcake' || itemType === 'cupcake-set') {
-        if (catSelect) catSelect.value = 'Birthday Cake';
+        if (catSelect) catSelect.value = 'Kids Cake';
         if (sizeSelect) {
           let matched = false;
           for (let i = 0; i < sizeSelect.options.length; i++) {
@@ -4796,7 +4796,7 @@
         }
         showToast(`"${itemName}" selected for your order!`);
       } else if (itemType === 'bento') {
-        if (catSelect) catSelect.value = 'Birthday Cake';
+        if (catSelect) catSelect.value = 'Kids Cake';
         if (sizeSelect) {
           let matched = false;
           for (let i = 0; i < sizeSelect.options.length; i++) {
@@ -4822,7 +4822,7 @@
         showToast(`Bento Cake selected for your order!`);
       } else {
         // ribbon cake, chocolate cake, butter cake
-        if (catSelect) catSelect.value = 'Birthday Cake';
+        if (catSelect) catSelect.value = 'Kids Cake';
         if (notesInput) {
           notesInput.value = `Shop Item: ${itemName} (Fresh celebration cake)`;
         }
@@ -4892,7 +4892,7 @@
       document.getElementById('sum-phone').textContent = phone ? `Tel: ${phone}` : '-';
 
       // Update Cake
-      document.getElementById('sum-category').textContent = category || 'Birthday Cake';
+      document.getElementById('sum-category').textContent = category || 'Kids Cake';
       document.getElementById('sum-size').textContent = size || 'Select weight/package';
       document.getElementById('sum-wording').textContent = wording ? `"${wording}"` : 'None specified';
 
@@ -6597,7 +6597,7 @@
       let formCat = '3D Design Cake';
       if (category === 'premium') formCat = 'Premium Quality Cake';
       if (category === 'wedding') formCat = 'Wedding & Bride-to-Be Cake';
-      if (category === 'birthday') formCat = 'Birthday Cake';
+      if (category === 'birthday') formCat = 'Kids Cake';
       if (category === 'combos') formCat = 'Combo & Gift Pack';
       if (category === 'vehicle') formCat = 'Vehicle Surprise';
 
@@ -7035,7 +7035,7 @@
         premium: 'Premium Quality Cake',
         design: '3D Design Cake',
         wedding: 'Wedding & Bride-to-Be Cake',
-        birthday: 'Birthday Cake',
+        birthday: 'Kids Cake',
         combo: 'Combo & Gift Pack',
         vehicle: 'Vehicle Surprise'
       };
