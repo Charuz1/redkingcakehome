@@ -569,41 +569,41 @@
                 <span class="block text-[10px] uppercase font-bold text-brand-subtle tracking-wider mb-2">Click to
                   preview signature bakes:</span>
                 <div class="grid grid-cols-6 gap-1.5">
-                  <button type="button"
-                    onclick="switchHeroCake('images/cake-wedding-2tier.jpg', 'Grand 2-Tier Floral Wedding', 'Royal Masterpiece', 'LKR 14,500', 'Sugar roses, pearl luster & monogram')"
-                    title="Royal Wedding 2-Tier"
+                  <button type="button" id="hero-thumb-btn-0"
+                    onclick="switchHeroCakeSlot(0)"
+                    title="Signature Bake 1"
                     class="rounded-xl overflow-hidden aspect-square border-2 border-brand-crimson hover:scale-105 transition-all shadow-xs focus:outline-none">
-                    <img src="images/cake-wedding-2tier.jpg" alt="Wedding" class="w-full h-full object-cover">
+                    <img id="hero-thumb-img-0" src="images/cake-wedding-2tier.jpg" alt="Signature Bake 1" class="w-full h-full object-cover">
                   </button>
-                  <button type="button"
-                    onclick="switchHeroCake('images/cake-safari-jungle.jpg', 'Jungle Safari Animals Theme', 'Kids Bestseller', 'LKR 6,500', 'Lion, giraffe, elephant & green piping')"
-                    title="Kids Safari Theme"
+                  <button type="button" id="hero-thumb-btn-1"
+                    onclick="switchHeroCakeSlot(1)"
+                    title="Signature Bake 2"
                     class="rounded-xl overflow-hidden aspect-square border border-gray-200 hover:border-brand-crimson hover:scale-105 transition-all shadow-xs focus:outline-none">
-                    <img src="images/cake-safari-jungle.jpg" alt="Safari" class="w-full h-full object-cover">
+                    <img id="hero-thumb-img-1" src="images/cake-safari-jungle.jpg" alt="Signature Bake 2" class="w-full h-full object-cover">
                   </button>
-                  <button type="button"
-                    onclick="switchHeroCake('images/cake-doll-nethuki.jpg', 'Princess Doll Rosette Dress Cake', 'Girls Bestseller', 'LKR 6,500', 'Handcrafted doll dress with yellow & pink rosettes')"
-                    title="Doll Dress Cake"
+                  <button type="button" id="hero-thumb-btn-2"
+                    onclick="switchHeroCakeSlot(2)"
+                    title="Signature Bake 3"
                     class="rounded-xl overflow-hidden aspect-square border border-gray-200 hover:border-brand-crimson hover:scale-105 transition-all shadow-xs focus:outline-none">
-                    <img src="images/cake-doll-nethuki.jpg" alt="Doll" class="w-full h-full object-cover">
+                    <img id="hero-thumb-img-2" src="images/cake-doll-nethuki.jpg" alt="Signature Bake 3" class="w-full h-full object-cover">
                   </button>
-                  <button type="button"
-                    onclick="switchHeroCake('images/cake-iphone-3d-box.jpg', '3D iPhone Pro Luxury Surprise', 'Novelty 3D Cake', 'LKR 7,800', 'Ultra-realistic edible iPhone box with custom wording')"
-                    title="iPhone 3D Cake"
+                  <button type="button" id="hero-thumb-btn-3"
+                    onclick="switchHeroCakeSlot(3)"
+                    title="Signature Bake 4"
                     class="rounded-xl overflow-hidden aspect-square border border-gray-200 hover:border-brand-crimson hover:scale-105 transition-all shadow-xs focus:outline-none">
-                    <img src="images/cake-iphone-3d-box.jpg" alt="iPhone" class="w-full h-full object-cover">
+                    <img id="hero-thumb-img-3" src="images/cake-iphone-3d-box.jpg" alt="Signature Bake 4" class="w-full h-full object-cover">
                   </button>
-                  <button type="button"
-                    onclick="switchHeroCake('images/cake-husband-luxury-hamper.jpg', 'Luxury Husband 30th Hamper & Cake', 'VIP Luxury Hamper', 'LKR 12,500', 'Chocolate drip cake, photo frame, bottle & cupcakes')"
-                    title="Husband Hamper"
+                  <button type="button" id="hero-thumb-btn-4"
+                    onclick="switchHeroCakeSlot(4)"
+                    title="Signature Bake 5"
                     class="rounded-xl overflow-hidden aspect-square border border-gray-200 hover:border-brand-crimson hover:scale-105 transition-all shadow-xs focus:outline-none">
-                    <img src="images/cake-husband-luxury-hamper.jpg" alt="Hamper" class="w-full h-full object-cover">
+                    <img id="hero-thumb-img-4" src="images/cake-husband-luxury-hamper.jpg" alt="Signature Bake 5" class="w-full h-full object-cover">
                   </button>
-                  <button type="button"
-                    onclick="switchHeroCake('images/cake-fudge-ganache.jpg', 'Dark Fudge Chocolate Glaze', 'Choc Bestseller', 'LKR 5,500', 'Belgian mirror glaze & mocha rosettes')"
-                    title="Dark Fudge Ganache"
+                  <button type="button" id="hero-thumb-btn-5"
+                    onclick="switchHeroCakeSlot(5)"
+                    title="Signature Bake 6"
                     class="rounded-xl overflow-hidden aspect-square border border-gray-200 hover:border-brand-crimson hover:scale-105 transition-all shadow-xs focus:outline-none">
-                    <img src="images/cake-fudge-ganache.jpg" alt="Fudge" class="w-full h-full object-cover">
+                    <img id="hero-thumb-img-5" src="images/cake-fudge-ganache.jpg" alt="Signature Bake 6" class="w-full h-full object-cover">
                   </button>
                 </div>
               </div>
@@ -2906,6 +2906,16 @@
             </svg>
             <span>Edit Packages</span>
           </button>
+          <button type="button" onclick="switchAdminTab('hero-photos')" id="tab-btn-hero-photos"
+            class="admin-tab-btn flex-1 py-2 px-3 rounded-xl font-bold text-xs transition-all text-brand-espresso hover:bg-white/60 flex items-center justify-center gap-1.5 whitespace-nowrap">
+            <svg class="w-3.5 h-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"
+              stroke-linecap="round" stroke-linejoin="round">
+              <rect x="3" y="3" width="18" height="18" rx="2" ry="2" />
+              <circle cx="8.5" cy="8.5" r="1.5" />
+              <polyline points="21 15 16 10 5 21" />
+            </svg>
+            <span>Hero Photos</span>
+          </button>
           <button type="button" onclick="switchAdminTab('orders-log')" id="tab-btn-orders-log"
             class="admin-tab-btn flex-1 py-2 px-3 rounded-xl font-bold text-xs transition-all text-brand-espresso hover:bg-white/60 flex items-center justify-center gap-1.5 whitespace-nowrap">
             <svg class="w-3.5 h-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"
@@ -3252,6 +3262,20 @@
               <button type="submit" class="px-5 py-2.5 rounded-xl bg-brand-crimson hover:bg-brand-dark text-white font-bold text-xs shadow-sm cursor-pointer">Save Package Changes ✓</button>
             </div>
           </form>
+        </div>
+
+        <!-- TAB CONTENT 2C: EDIT HERO SIGNATURE BAKES PHOTOS -->
+        <div id="admin-tab-hero-photos" class="admin-tab-pane hidden space-y-3">
+          <div class="flex items-center justify-between pb-2 border-b border-gray-100">
+            <div>
+              <h4 class="font-bold text-sm text-brand-espresso">Edit Hero Signature Bakes (Top 6 Showcase Photos)</h4>
+              <p class="text-xs text-brand-subtle">Change any of the 6 featured photos shown at the top of the home page.</p>
+            </div>
+            <button type="button" onclick="resetAdminHeroPhotos()" class="text-[11px] text-brand-subtle hover:text-rose-600 underline cursor-pointer">Reset Defaults</button>
+          </div>
+          <div id="admin-hero-photos-grid" class="grid grid-cols-2 sm:grid-cols-3 gap-3">
+            <!-- Dynamically populated 6 hero photo slots -->
+          </div>
         </div>
 
         <!-- TAB CONTENT 3: DAILY ORDERS LOG -->
@@ -4191,6 +4215,7 @@
           filterCakes(typeof currentGalleryCategory !== 'undefined' ? currentGalleryCategory : 'all');
           applyStoreStatus(getStoreStatus());
           if (typeof applyPackageOverrides === 'function') applyPackageOverrides();
+          if (typeof applyHeroPhotos === 'function') applyHeroPhotos();
           if (typeof isAdminUnlocked !== 'undefined' && isAdminUnlocked && typeof renderAdminUploadedList === 'function') {
             renderAdminUploadedList();
           }
@@ -6394,6 +6419,7 @@
         customCakes: getCustomCakes().filter(c => !String(c.image || '').startsWith('data:') || String(c.image || '').length < 1000000),
         storeStatus: getStoreStatus(),
         packageOverrides: typeof getPackageOverrides === 'function' ? getPackageOverrides() : {},
+        heroPhotos: typeof getHeroPhotos === 'function' ? getHeroPhotos() : [],
         adminPasswordHash: getStoredAdminPwdHash(),
         updatedAt: new Date().toISOString()
       };
@@ -6499,6 +6525,7 @@
 
       if (tabId === 'manage-photos') renderAdminUploadedList();
       if (tabId === 'packages' && typeof loadPackageIntoEditor === 'function') loadPackageIntoEditor(1);
+      if (tabId === 'hero-photos' && typeof renderAdminHeroPhotos === 'function') renderAdminHeroPhotos();
       if (tabId === 'orders-log') renderAdminOrdersList();
     }
 
@@ -7177,8 +7204,130 @@
       location.reload();
     }
 
+    // --- HERO SIGNATURE BAKES PHOTO EDITOR ---
+    const DEFAULT_HERO_PHOTOS = [
+      'images/cake-wedding-2tier.jpg',
+      'images/cake-safari-jungle.jpg',
+      'images/cake-doll-nethuki.jpg',
+      'images/cake-iphone-3d-box.jpg',
+      'images/cake-husband-luxury-hamper.jpg',
+      'images/cake-fudge-ganache.jpg'
+    ];
+    let currentHeroSlotIdx = 0;
+
+    function getHeroPhotos() {
+      let localPhotos = null;
+      try {
+        const raw = localStorage.getItem('redking_hero_photos');
+        if (raw) {
+          const parsed = JSON.parse(raw);
+          if (Array.isArray(parsed) && parsed.length === 6) localPhotos = parsed;
+        }
+      } catch (e) {}
+      if (localPhotos) return localPhotos;
+      if (remoteSiteData && Array.isArray(remoteSiteData.heroPhotos) && remoteSiteData.heroPhotos.length === 6) {
+        return remoteSiteData.heroPhotos;
+      }
+      return [...DEFAULT_HERO_PHOTOS];
+    }
+
+    function applyHeroPhotos() {
+      const photos = getHeroPhotos();
+      photos.forEach((src, i) => {
+        const thumbImg = document.getElementById(`hero-thumb-img-${i}`);
+        if (thumbImg && src) thumbImg.src = src;
+      });
+      const mainImg = document.getElementById('hero-cake-img');
+      if (mainImg && photos[currentHeroSlotIdx]) {
+        mainImg.src = photos[currentHeroSlotIdx];
+      }
+    }
+
+    function switchHeroCakeSlot(idx) {
+      currentHeroSlotIdx = idx;
+      const photos = getHeroPhotos();
+      const src = photos[idx] || DEFAULT_HERO_PHOTOS[idx];
+      switchHeroCake(src, '', '', '', '');
+      for (let i = 0; i < 6; i++) {
+        const btn = document.getElementById(`hero-thumb-btn-${i}`);
+        if (!btn) continue;
+        if (i === idx) {
+          btn.classList.add('border-2', 'border-brand-crimson');
+          btn.classList.remove('border', 'border-gray-200');
+        } else {
+          btn.classList.remove('border-2', 'border-brand-crimson');
+          btn.classList.add('border', 'border-gray-200');
+        }
+      }
+    }
+
+    function renderAdminHeroPhotos() {
+      const grid = document.getElementById('admin-hero-photos-grid');
+      if (!grid) return;
+      const photos = getHeroPhotos();
+      grid.innerHTML = photos.map((src, idx) => `
+        <div class="p-3 rounded-2xl border border-brand-gold/25 bg-white shadow-xs space-y-2 text-center">
+          <span class="text-[11px] font-bold text-brand-espresso block">Hero Slot #${idx + 1} ${idx === 0 ? '(Main Default)' : ''}</span>
+          <div class="aspect-square rounded-xl overflow-hidden bg-brand-cream border border-gray-200">
+            <img src="${src}" alt="Hero Slot ${idx + 1}" class="w-full h-full object-cover" onerror="this.src='images/cake-pink-oreo-ama.jpg'">
+          </div>
+          <label class="block w-full py-1.5 px-2 rounded-xl bg-brand-crimson hover:bg-brand-dark text-white text-[11px] font-bold cursor-pointer transition-all">
+            Change Photo
+            <input type="file" accept="image/*" class="hidden" onchange="handleAdminHeroPhotoChange(${idx}, event)">
+          </label>
+        </div>
+      `).join('');
+    }
+
+    function handleAdminHeroPhotoChange(idx, event) {
+      const file = event.target.files?.[0];
+      if (!file) return;
+      const reader = new FileReader();
+      reader.onload = (e) => {
+        const img = new Image();
+        img.onload = () => {
+          const canvas = document.createElement('canvas');
+          const maxDim = 900;
+          let w = img.width, h = img.height;
+          if (w > h && w > maxDim) { h = Math.round(h * maxDim / w); w = maxDim; }
+          else if (h > maxDim) { w = Math.round(w * maxDim / h); h = maxDim; }
+          canvas.width = w;
+          canvas.height = h;
+          canvas.getContext('2d').drawImage(img, 0, 0, w, h);
+          const dataUrl = canvas.toDataURL('image/jpeg', 0.82);
+
+          const photos = getHeroPhotos();
+          photos[idx] = dataUrl;
+          localStorage.setItem('redking_hero_photos', JSON.stringify(photos));
+          applyHeroPhotos();
+          switchHeroCakeSlot(idx);
+          renderAdminHeroPhotos();
+
+          if (localStorage.getItem('redking_github_pat')) {
+            publishSiteDataToGitHub(false);
+            alert(`✓ Hero Slot #${idx + 1} photo updated & publishing live!`);
+          } else {
+            alert(`✓ Hero Slot #${idx + 1} updated locally! (Save your GitHub Token in Security & Sync to publish live.)`);
+          }
+        };
+        img.src = e.target.result;
+      };
+      reader.readAsDataURL(file);
+    }
+
+    function resetAdminHeroPhotos() {
+      if (!confirm('Reset all 6 Hero Signature Bakes photos to defaults?')) return;
+      localStorage.removeItem('redking_hero_photos');
+      if (remoteSiteData) remoteSiteData.heroPhotos = null;
+      applyHeroPhotos();
+      switchHeroCakeSlot(0);
+      renderAdminHeroPhotos();
+      if (localStorage.getItem('redking_github_pat')) publishSiteDataToGitHub(false);
+    }
+
     document.addEventListener('DOMContentLoaded', () => {
       applyPackageOverrides();
+      applyHeroPhotos();
     });
 
     // --- ORDERS LOG TRACKER ---
