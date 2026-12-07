@@ -2837,18 +2837,6 @@
             class="hidden p-3 rounded-xl bg-rose-50 border border-rose-300 text-rose-800 text-xs font-bold text-center">
           </div>
 
-          <!-- Login Mode Switcher: Password vs SMS OTP (0762800955) -->
-          <div class="grid grid-cols-2 gap-1.5 p-1 rounded-2xl bg-brand-cream/80 border border-brand-gold/25">
-            <button type="button" id="login-mode-pwd-btn" onclick="switchAdminLoginMode('password')"
-              class="py-2 px-3 rounded-xl text-xs font-bold bg-white text-brand-crimson shadow-xs transition-all cursor-pointer">
-              Password Login
-            </button>
-            <button type="button" id="login-mode-otp-btn" onclick="switchAdminLoginMode('otp')"
-              class="py-2 px-3 rounded-xl text-xs font-bold text-brand-espresso hover:bg-white/60 transition-all cursor-pointer">
-              OTP (076 280 0955)
-            </button>
-          </div>
-
           <div id="admin-password-box" class="space-y-3">
             <div class="space-y-1">
               <label for="admin-email-input" class="block text-xs font-bold text-brand-espresso uppercase tracking-wider">
@@ -2879,41 +2867,18 @@
               </div>
             </div>
 
+            <label class="flex items-center gap-2 text-xs text-brand-espresso font-medium cursor-pointer select-none">
+              <input type="checkbox" id="admin-remember-me" checked
+                class="w-4 h-4 rounded accent-brand-crimson cursor-pointer">
+              <span>Keep me logged in on this device (Save Login)</span>
+            </label>
+
             <p id="admin-pin-error" class="text-xs text-rose-600 font-bold hidden text-center">Incorrect email or
               password. Access denied.</p>
 
             <button type="button" id="admin-unlock-btn" onclick="verifyAdminPin()"
               class="w-full py-3.5 rounded-xl bg-brand-crimson hover:bg-brand-dark text-white font-extrabold text-sm shadow-md transition-all transform hover:-translate-y-0.5 cursor-pointer">
               Unlock Admin Dashboard
-            </button>
-          </div>
-
-          <!-- SMS OTP Login Box (0762800955) -->
-          <div id="admin-otp-box" class="hidden space-y-3">
-            <div class="p-3 rounded-xl bg-emerald-50 border border-emerald-200 text-xs text-emerald-900 space-y-1">
-              <p class="font-bold">Admin Mobile: <span class="font-mono">076 280 0955</span></p>
-              <p class="text-[11px] text-emerald-800">Click "Send OTP" to receive a 6-digit verification code via SMS.</p>
-            </div>
-
-            <button type="button" id="admin-send-otp-btn" onclick="sendAdminOtp()"
-              class="w-full py-2.5 rounded-xl bg-brand-espresso hover:bg-black text-white font-bold text-xs shadow-sm transition-all cursor-pointer">
-              Send 6-Digit OTP to 076 280 0955
-            </button>
-
-            <p id="admin-otp-status" class="hidden text-[11px] font-bold text-center"></p>
-
-            <div class="space-y-1">
-              <label for="admin-otp-input" class="block text-xs font-bold text-brand-espresso uppercase tracking-wider">
-                Enter 6-Digit OTP
-              </label>
-              <input type="text" id="admin-otp-input" maxlength="6" inputmode="numeric" placeholder="••••••"
-                onkeydown="if(event.key==='Enter') verifyAdminOtp()"
-                class="w-full px-4 py-3 rounded-2xl border-2 border-brand-gold/40 font-mono text-center text-lg tracking-[0.4em] focus:border-brand-crimson focus:outline-none bg-brand-ivory/60 shadow-inner">
-            </div>
-
-            <button type="button" onclick="verifyAdminOtp()"
-              class="w-full py-3.5 rounded-xl bg-brand-crimson hover:bg-brand-dark text-white font-extrabold text-sm shadow-md transition-all cursor-pointer">
-              Verify OTP &amp; Unlock
             </button>
           </div>
 
@@ -3470,33 +3435,6 @@
               </button>
             </div>
             <p id="github-sync-status" class="text-[11px] text-amber-900 hidden"></p>
-          </div>
-
-          <!-- SMS OTP Gateway Setup (0762800955) -->
-          <div class="p-4 rounded-2xl bg-white border border-gray-200 space-y-3">
-            <div class="flex items-start justify-between gap-2 pb-1 border-b border-gray-100">
-              <div>
-                <h4 class="font-bold text-sm text-brand-espresso">SMS OTP Gateway (076 280 0955)</h4>
-                <p class="text-[11px] text-brand-subtle">Connect Notify.lk or Text.lk to receive 6-digit SMS OTP codes on 0762800955.</p>
-              </div>
-              <span id="sms-gateway-badge" class="text-[10px] font-bold px-2 py-0.5 rounded-full bg-gray-100 text-gray-700 whitespace-nowrap">Not Configured</span>
-            </div>
-            <div class="grid grid-cols-1 sm:grid-cols-2 gap-2 text-xs">
-              <select id="sms-gw-provider" class="px-3 py-2 rounded-xl border border-gray-300 bg-brand-ivory/50 text-xs">
-                <option value="notifylk">Notify.lk (Sri Lanka)</option>
-                <option value="textlk">Text.lk (Sri Lanka)</option>
-              </select>
-              <input type="text" id="sms-gw-sender" placeholder="Sender ID (e.g. NotifyDEMO or RedKing)"
-                class="px-3 py-2 rounded-xl border border-gray-300 bg-brand-ivory/50 text-xs">
-              <input type="text" id="sms-gw-userid" placeholder="User ID (for Notify.lk)"
-                class="px-3 py-2 rounded-xl border border-gray-300 bg-brand-ivory/50 text-xs font-mono">
-              <input type="password" id="sms-gw-apikey" placeholder="API Key / Bearer Token"
-                class="px-3 py-2 rounded-xl border border-gray-300 bg-brand-ivory/50 text-xs font-mono">
-            </div>
-            <button type="button" onclick="saveSmsGatewayConfig()"
-              class="px-4 py-2 rounded-xl bg-brand-espresso hover:bg-black text-white font-bold text-xs cursor-pointer">
-              Save SMS OTP Settings
-            </button>
           </div>
 
           <!-- Change Admin Password Card -->
@@ -6188,13 +6126,16 @@
       return DEFAULT_ADMIN_PWD_HASH;
     }
 
+    const ADMIN_REMEMBER_TTL_MS = 30 * 24 * 60 * 60 * 1000; // 30 days
+
     function getActiveAdminSession() {
       try {
-        const raw = sessionStorage.getItem('redking_admin_session_v2');
+        const raw = localStorage.getItem('redking_admin_session_v2') || sessionStorage.getItem('redking_admin_session_v2');
         if (!raw) return null;
         const sess = JSON.parse(raw);
         if (!sess || !sess.email || !sess.token || !sess.expiresAt) return null;
         if (Date.now() > sess.expiresAt) {
+          localStorage.removeItem('redking_admin_session_v2');
           sessionStorage.removeItem('redking_admin_session_v2');
           return null;
         }
@@ -6207,8 +6148,11 @@
     function refreshAdminSessionTTL() {
       const sess = getActiveAdminSession();
       if (sess) {
-        sess.expiresAt = Date.now() + ADMIN_SESSION_TTL_MS;
-        sessionStorage.setItem('redking_admin_session_v2', JSON.stringify(sess));
+        const isPersistent = !!localStorage.getItem('redking_admin_session_v2');
+        sess.expiresAt = Date.now() + (isPersistent ? ADMIN_REMEMBER_TTL_MS : ADMIN_SESSION_TTL_MS);
+        const serialized = JSON.stringify(sess);
+        if (isPersistent) localStorage.setItem('redking_admin_session_v2', serialized);
+        else sessionStorage.setItem('redking_admin_session_v2', serialized);
       }
     }
 
@@ -6320,8 +6264,11 @@
         updateLockoutUI();
         const emailInput = document.getElementById('admin-email-input');
         const pinInput = document.getElementById('admin-pin-input');
+        const savedEmail = localStorage.getItem('redking_admin_saved_email') || '';
+        if (emailInput && !emailInput.value && savedEmail) emailInput.value = savedEmail;
         if (pinInput) pinInput.value = '';
-        if (emailInput) setTimeout(() => emailInput.focus(), 150);
+        if (emailInput && !emailInput.value) setTimeout(() => emailInput.focus(), 150);
+        else if (pinInput) setTimeout(() => pinInput.focus(), 150);
       }
     }
 
@@ -6332,13 +6279,23 @@
 
     function unlockAdminDashboard(email) {
       localStorage.removeItem('redking_admin_lockout');
+      localStorage.setItem('redking_admin_saved_email', email);
+      const remember = document.getElementById('admin-remember-me')?.checked !== false;
       const randomToken = Array.from(crypto.getRandomValues ? crypto.getRandomValues(new Uint8Array(16)) : [Date.now()])
         .map(b => b.toString(16).padStart(2, '0')).join('');
-      sessionStorage.setItem('redking_admin_session_v2', JSON.stringify({
+      const sessObj = {
         token: randomToken,
         email: email,
-        expiresAt: Date.now() + ADMIN_SESSION_TTL_MS
-      }));
+        expiresAt: Date.now() + (remember ? ADMIN_REMEMBER_TTL_MS : ADMIN_SESSION_TTL_MS)
+      };
+      const serialized = JSON.stringify(sessObj);
+      if (remember) {
+        localStorage.setItem('redking_admin_session_v2', serialized);
+        sessionStorage.removeItem('redking_admin_session_v2');
+      } else {
+        sessionStorage.setItem('redking_admin_session_v2', serialized);
+        localStorage.removeItem('redking_admin_session_v2');
+      }
       isAdminUnlocked = true;
       document.getElementById('admin-pin-error')?.classList.add('hidden');
 
@@ -6357,7 +6314,6 @@
       renderAdminOrdersList();
       syncAdminControlsUI();
       syncGitHubTokenUI();
-      syncSmsGatewayUI();
       filterCakes(currentGalleryCategory);
     }
 
@@ -6401,152 +6357,7 @@
       }
     }
 
-    // --- SMS OTP LOGIN (0762800955) & WEBSITE VIEWS COUNTER ---
-    const ADMIN_OTP_PHONE = '94762800955';
-    let pendingOtpHash = null;
-    let pendingOtpExpires = 0;
-
-    function switchAdminLoginMode(mode) {
-      const pwdBox = document.getElementById('admin-password-box');
-      const otpBox = document.getElementById('admin-otp-box');
-      const pwdBtn = document.getElementById('login-mode-pwd-btn');
-      const otpBtn = document.getElementById('login-mode-otp-btn');
-      if (mode === 'otp') {
-        pwdBox?.classList.add('hidden');
-        otpBox?.classList.remove('hidden');
-        otpBtn?.classList.add('bg-white', 'text-brand-crimson', 'shadow-xs');
-        otpBtn?.classList.remove('text-brand-espresso');
-        pwdBtn?.classList.remove('bg-white', 'text-brand-crimson', 'shadow-xs');
-        pwdBtn?.classList.add('text-brand-espresso');
-      } else {
-        otpBox?.classList.add('hidden');
-        pwdBox?.classList.remove('hidden');
-        pwdBtn?.classList.add('bg-white', 'text-brand-crimson', 'shadow-xs');
-        pwdBtn?.classList.remove('text-brand-espresso');
-        otpBtn?.classList.remove('bg-white', 'text-brand-crimson', 'shadow-xs');
-        otpBtn?.classList.add('text-brand-espresso');
-      }
-    }
-
-    function getSmsGatewayConfig() {
-      try {
-        return JSON.parse(localStorage.getItem('redking_sms_gw') || 'null');
-      } catch (e) { return null; }
-    }
-
-    function syncSmsGatewayUI() {
-      const cfg = getSmsGatewayConfig();
-      const badge = document.getElementById('sms-gateway-badge');
-      if (cfg && cfg.apiKey) {
-        if (badge) {
-          badge.textContent = `${cfg.provider === 'textlk' ? 'Text.lk' : 'Notify.lk'} Ready`;
-          badge.className = 'text-[10px] font-bold px-2 py-0.5 rounded-full bg-emerald-100 text-emerald-800 whitespace-nowrap';
-        }
-        const provEl = document.getElementById('sms-gw-provider');
-        const senderEl = document.getElementById('sms-gw-sender');
-        const userEl = document.getElementById('sms-gw-userid');
-        const keyEl = document.getElementById('sms-gw-apikey');
-        if (provEl) provEl.value = cfg.provider || 'notifylk';
-        if (senderEl) senderEl.value = cfg.senderId || '';
-        if (userEl) userEl.value = cfg.userId || '';
-        if (keyEl) keyEl.value = cfg.apiKey || '';
-      } else if (badge) {
-        badge.textContent = 'Not Configured';
-        badge.className = 'text-[10px] font-bold px-2 py-0.5 rounded-full bg-gray-100 text-gray-700 whitespace-nowrap';
-      }
-    }
-
-    function saveSmsGatewayConfig() {
-      const provider = document.getElementById('sms-gw-provider')?.value || 'notifylk';
-      const senderId = document.getElementById('sms-gw-sender')?.value.trim() || 'NotifyDEMO';
-      const userId = document.getElementById('sms-gw-userid')?.value.trim() || '';
-      const apiKey = document.getElementById('sms-gw-apikey')?.value.trim() || '';
-      if (!apiKey) {
-        localStorage.removeItem('redking_sms_gw');
-        syncSmsGatewayUI();
-        alert('SMS Gateway settings cleared.');
-        return;
-      }
-      localStorage.setItem('redking_sms_gw', JSON.stringify({ provider, senderId, userId, apiKey }));
-      syncSmsGatewayUI();
-      alert('✓ SMS OTP Gateway saved! You can now log in with SMS OTP to 076 280 0955.');
-    }
-
-    async function sendAdminOtp() {
-      if (updateLockoutUI()) return;
-      const statusEl = document.getElementById('admin-otp-status');
-      const showStatus = (msg, ok = true) => {
-        if (!statusEl) return;
-        statusEl.textContent = msg;
-        statusEl.className = `text-[11px] font-bold text-center ${ok ? 'text-emerald-700' : 'text-rose-600'}`;
-        statusEl.classList.remove('hidden');
-      };
-
-      const cfg = getSmsGatewayConfig();
-      if (!cfg || !cfg.apiKey) {
-        showStatus('SMS Gateway not configured yet. Log in with Password once and add Notify.lk / Text.lk keys in Security & Sync.', false);
-        return;
-      }
-
-      const otpCode = String(Math.floor(100000 + Math.random() * 900000));
-      pendingOtpHash = sha256Hex(ADMIN_PWD_SALT + otpCode);
-      pendingOtpExpires = Date.now() + 5 * 60 * 1000;
-
-      const msg = `Red King Cake Admin OTP: ${otpCode} (Valid for 5 minutes)`;
-      showStatus('Sending OTP to 076 280 0955...', true);
-
-      try {
-        let res;
-        if (cfg.provider === 'textlk') {
-          res = await fetch('https://app.text.lk/api/v3/sms/send', {
-            method: 'POST',
-            headers: { 'Authorization': `Bearer ${cfg.apiKey}`, 'Content-Type': 'application/json', 'Accept': 'application/json' },
-            body: JSON.stringify({ recipient: ADMIN_OTP_PHONE, sender_id: cfg.senderId || 'TextLKDemo', type: 'plain', message: msg })
-          });
-        } else {
-          const url = `https://app.notify.lk/api/v1/send?user_id=${encodeURIComponent(cfg.userId)}&api_key=${encodeURIComponent(cfg.apiKey)}&sender_id=${encodeURIComponent(cfg.senderId || 'NotifyDEMO')}&to=${ADMIN_OTP_PHONE}&message=${encodeURIComponent(msg)}`;
-          res = await fetch(url);
-        }
-        if (res.ok) {
-          showStatus('✓ 6-digit OTP sent to 076 280 0955! Check your SMS.', true);
-          document.getElementById('admin-otp-input')?.focus();
-        } else {
-          showStatus('SMS Gateway rejected the request. Check your API keys in Security & Sync.', false);
-        }
-      } catch (e) {
-        showStatus('Could not reach SMS Gateway. Please check internet connection or log in with Password.', false);
-      }
-    }
-
-    function verifyAdminOtp() {
-      if (updateLockoutUI()) return;
-      const statusEl = document.getElementById('admin-otp-status');
-      const code = document.getElementById('admin-otp-input')?.value.trim() || '';
-      if (!pendingOtpHash || Date.now() > pendingOtpExpires) {
-        if (statusEl) {
-          statusEl.textContent = 'OTP expired or not sent. Click "Send 6-Digit OTP" first.';
-          statusEl.className = 'text-[11px] font-bold text-center text-rose-600';
-          statusEl.classList.remove('hidden');
-        }
-        return;
-      }
-      if (sha256Hex(ADMIN_PWD_SALT + code) === pendingOtpHash) {
-        pendingOtpHash = null;
-        unlockAdminDashboard('0762800955 (OTP)');
-      } else {
-        const state = getLockoutState();
-        state.attempts = (state.attempts || 0) + 1;
-        if (state.attempts >= ADMIN_MAX_ATTEMPTS) state.lockedUntil = Date.now() + ADMIN_LOCKOUT_MS;
-        localStorage.setItem('redking_admin_lockout', JSON.stringify(state));
-        if (statusEl) {
-          statusEl.textContent = `Invalid OTP! (${Math.max(0, ADMIN_MAX_ATTEMPTS - state.attempts)} attempts left)`;
-          statusEl.className = 'text-[11px] font-bold text-center text-rose-600';
-          statusEl.classList.remove('hidden');
-        }
-        updateLockoutUI();
-      }
-    }
-
+    // --- WEBSITE VIEWS COUNTER ---
     async function trackAndLoadWebsiteViews() {
       const countEl = document.getElementById('admin-views-count');
       const alreadyCounted = sessionStorage.getItem('redking_view_counted');
@@ -6571,6 +6382,7 @@
     }
 
     function adminLogout() {
+      localStorage.removeItem('redking_admin_session_v2');
       sessionStorage.removeItem('redking_admin_session_v2');
       isAdminUnlocked = false;
       filterCakes(currentGalleryCategory);
